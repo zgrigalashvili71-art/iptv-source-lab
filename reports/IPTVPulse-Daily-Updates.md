@@ -9,10 +9,10 @@
 
 ## Lightweight reachability sample
 - URLs tested: **1**
-- Immediately reachable/media-like: **1 (100.0%)**
+- Immediately reachable/media-like: **0 (0.0%)**
 
 ### Probe results
-- HTTP_200: 1
+- TIMEOUT: 1
 
 ### Most common source domains in tested sample
 - `img.shields.io`: 1
