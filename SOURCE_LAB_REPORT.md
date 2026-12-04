@@ -6,7 +6,7 @@ This repository tests the three candidate GitHub projects separately before anyt
 |---|---:|---:|---:|---:|---|
 | High-Stability-IPTV-Service | 0 | 0 | 0 | 0.0% |  |
 | SHAJON-404 IPTV | 0 | 0 | 0 | 0% | clone failed |
-| IPTVPulse-Daily-Updates | 1 | 1 | 1 | 0.0% | TIMEOUT:1 |
+| IPTVPulse-Daily-Updates | 1 | 1 | 1 | 100.0% | HTTP_200:1 |
 
 ## What this lab does
 - Clones each candidate repository independently.
